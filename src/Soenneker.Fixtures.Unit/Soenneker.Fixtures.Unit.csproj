@@ -46,6 +46,6 @@
     <ItemGroup>
         <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
         <PackageReference Include="Serilog.Sinks.XUnit.Injectable" Version="11.0.318" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1033" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1035" />
     </ItemGroup>
 </Project>
